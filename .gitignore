@@ -1,0 +1,6 @@
+# Local config with real credentials – never commit
+config/config.php
+
+# Logs (may contain sensitive data)
+logs/*.log
+logs/
